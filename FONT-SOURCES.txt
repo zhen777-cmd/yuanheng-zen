@@ -1,0 +1,5 @@
+Glyph subsets only; original glyph designs preserved. Internal family names changed for OFL compliance.
+YH Brush: Bakudai Bold, https://github.com/max32002/bakudaifont
+YH Hand: MasaFont Regular, https://github.com/max32002/masafont
+YH Display: GenRyuMin2 TW Medium, https://github.com/ButTaiwan/genryu-font
+YH Text: Noto Serif CJK TC Regular, https://github.com/notofonts/noto-cjk
